@@ -8,304 +8,304 @@
     "lastmod": "2026-09-27"
   },
   "/templates/broadsheet": {
-    "hash": "2966c1ae1c52d801",
-    "lastmod": "2026-11-02"
+    "hash": "15ed83ecabe71da8",
+    "lastmod": "2026-11-06"
   },
   "/templates/marquee": {
-    "hash": "933c298cc539c0c9",
-    "lastmod": "2026-11-02"
+    "hash": "a0d206eaa1dfd3da",
+    "lastmod": "2026-11-06"
   },
   "/templates/atlas": {
-    "hash": "34200821a5713f15",
-    "lastmod": "2026-11-02"
+    "hash": "ef275f64facd76e0",
+    "lastmod": "2026-11-06"
   },
   "/templates/chronicle": {
-    "hash": "42cda7bec21b3479",
-    "lastmod": "2026-11-02"
+    "hash": "a0d3368e4b18fceb",
+    "lastmod": "2026-11-06"
   },
   "/templates/folio-noir": {
-    "hash": "4de6c28dce38c790",
-    "lastmod": "2026-11-02"
+    "hash": "4f691a204ee250c6",
+    "lastmod": "2026-11-06"
   },
   "/templates/terrace": {
-    "hash": "ecc91808b690dea0",
-    "lastmod": "2026-11-02"
+    "hash": "7a469cde360014e2",
+    "lastmod": "2026-11-06"
   },
   "/templates/flare": {
-    "hash": "6d5eecad4f212c41",
-    "lastmod": "2026-11-02"
+    "hash": "cee25589941df51e",
+    "lastmod": "2026-11-06"
   },
   "/templates/dossier": {
-    "hash": "86a9937df5ba1cd6",
-    "lastmod": "2026-11-02"
+    "hash": "5a3e1663ae1d92c4",
+    "lastmod": "2026-11-06"
   },
   "/templates/keystone": {
-    "hash": "de5fe9a82c7c1b99",
-    "lastmod": "2026-11-02"
+    "hash": "6947d403233ae75c",
+    "lastmod": "2026-11-06"
   },
   "/templates/meridian": {
-    "hash": "0481a00f743f0baf",
-    "lastmod": "2026-11-02"
+    "hash": "d8584516d30ec59d",
+    "lastmod": "2026-11-06"
   },
   "/templates/schematic": {
-    "hash": "157619cdfddc37b7",
-    "lastmod": "2026-11-02"
+    "hash": "e2e8e2f35b8100b0",
+    "lastmod": "2026-11-06"
   },
   "/templates/volta": {
-    "hash": "d56e098cdca18632",
-    "lastmod": "2026-11-02"
+    "hash": "e5a97ba5125c1d99",
+    "lastmod": "2026-11-06"
   },
   "/templates/punch": {
-    "hash": "831d0c18ca915dba",
-    "lastmod": "2026-11-02"
+    "hash": "20afebc3d5d7e8b2",
+    "lastmod": "2026-11-06"
   },
   "/templates/clarity": {
-    "hash": "3cfd40eda9fe9db0",
-    "lastmod": "2026-11-02"
+    "hash": "e54eb58cc1a65268",
+    "lastmod": "2026-11-06"
   },
   "/templates/obsidian": {
-    "hash": "7861c0875392e616",
-    "lastmod": "2026-11-02"
+    "hash": "c1b23abe3ae50c04",
+    "lastmod": "2026-11-06"
   },
   "/templates/onyx-noir": {
-    "hash": "42ac71ae7bf16cfd",
-    "lastmod": "2026-11-02"
+    "hash": "ad48c1d19c2d6e91",
+    "lastmod": "2026-11-06"
   },
   "/templates/cascade": {
-    "hash": "22396242373dea54",
-    "lastmod": "2026-11-02"
+    "hash": "396f209c8624ff97",
+    "lastmod": "2026-11-06"
   },
   "/templates/sapphire": {
-    "hash": "c58d011fe4ac214e",
-    "lastmod": "2026-11-02"
+    "hash": "9e66e7ca625de948",
+    "lastmod": "2026-11-06"
   },
   "/templates/garnet": {
-    "hash": "85d9d9d41d1d4407",
-    "lastmod": "2026-11-02"
+    "hash": "de7934a18f430f59",
+    "lastmod": "2026-11-06"
   },
   "/templates/initials": {
-    "hash": "2e9b225ab7ba0cce",
-    "lastmod": "2026-11-02"
+    "hash": "593a8cacfb900d9c",
+    "lastmod": "2026-11-06"
   },
   "/templates/emblem": {
-    "hash": "ad5b8a774eff0019",
-    "lastmod": "2026-11-02"
+    "hash": "36f37d0d939e1324",
+    "lastmod": "2026-11-06"
   },
   "/templates/verde": {
-    "hash": "73688f742480283a",
-    "lastmod": "2026-11-02"
+    "hash": "838363df31acb879",
+    "lastmod": "2026-11-06"
   },
   "/templates/onyx-gold": {
-    "hash": "80e97c7a77b964e9",
-    "lastmod": "2026-11-02"
+    "hash": "b1a8d2c1d357ba42",
+    "lastmod": "2026-11-06"
   },
   "/templates/pinnacle": {
-    "hash": "4896db131ce6dbef",
-    "lastmod": "2026-11-02"
+    "hash": "c94688bf7137db1c",
+    "lastmod": "2026-11-06"
   },
   "/templates/crest": {
-    "hash": "e117dca1c1ba885e",
-    "lastmod": "2026-11-02"
+    "hash": "d6d5f818ff9bb15b",
+    "lastmod": "2026-11-06"
   },
   "/templates/ribbon": {
-    "hash": "c56e17af13afa923",
-    "lastmod": "2026-11-02"
+    "hash": "cf07807d3a2a4c09",
+    "lastmod": "2026-11-06"
   },
   "/templates/orchid": {
-    "hash": "4ae14618dce6d29a",
-    "lastmod": "2026-11-02"
+    "hash": "a7ce0e088fc3a1ea",
+    "lastmod": "2026-11-06"
   },
   "/templates/aurum": {
-    "hash": "abeae9af9914d03b",
-    "lastmod": "2026-11-02"
+    "hash": "934ae565b7b78097",
+    "lastmod": "2026-11-06"
   },
   "/templates/aurum-editorial": {
-    "hash": "53d9325f6cfeeb0b",
-    "lastmod": "2026-11-02"
+    "hash": "f6e507bcf055bac3",
+    "lastmod": "2026-11-06"
   },
   "/templates/swiss-aurum": {
-    "hash": "96c156cd288117e1",
-    "lastmod": "2026-11-02"
+    "hash": "b1c84df98abb687f",
+    "lastmod": "2026-11-06"
   },
   "/templates/atelier": {
-    "hash": "1f541b959b56d7be",
-    "lastmod": "2026-11-02"
+    "hash": "5ecb0c012034cb8b",
+    "lastmod": "2026-11-06"
   },
   "/templates/harvard": {
-    "hash": "80607743f51b76ed",
-    "lastmod": "2026-11-02"
+    "hash": "418d324489a785e3",
+    "lastmod": "2026-11-06"
   },
   "/templates/garamond": {
-    "hash": "23b621ff6be196a6",
-    "lastmod": "2026-11-02"
+    "hash": "ae30a8a7473a4e56",
+    "lastmod": "2026-11-06"
   },
   "/templates/modern": {
-    "hash": "9b5f32d82c9b6e81",
-    "lastmod": "2026-11-02"
+    "hash": "f48c069471f6886f",
+    "lastmod": "2026-11-06"
   },
   "/templates/classic": {
-    "hash": "aae5105a8e9e3f54",
-    "lastmod": "2026-11-02"
+    "hash": "0862c712a8663cb4",
+    "lastmod": "2026-11-06"
   },
   "/templates/cambridge": {
-    "hash": "eb901080547d52ca",
-    "lastmod": "2026-11-02"
+    "hash": "75f2a540a54a890e",
+    "lastmod": "2026-11-06"
   },
   "/templates/vector": {
-    "hash": "6ec4905d1d297e43",
-    "lastmod": "2026-11-02"
+    "hash": "f55ff9f509fe7cbd",
+    "lastmod": "2026-11-06"
   },
   "/templates/minimal": {
-    "hash": "777b86e4d875e0f3",
-    "lastmod": "2026-11-02"
+    "hash": "09b0a3151853f72a",
+    "lastmod": "2026-11-06"
   },
   "/templates/executive": {
-    "hash": "41136abea7c161a9",
-    "lastmod": "2026-11-02"
+    "hash": "4af699db31d92ac7",
+    "lastmod": "2026-11-06"
   },
   "/templates/timeline": {
-    "hash": "f6914d5899bfda5f",
-    "lastmod": "2026-11-02"
+    "hash": "116cdaa4e7abb09f",
+    "lastmod": "2026-11-06"
   },
   "/templates/double": {
-    "hash": "30046638d618531e",
-    "lastmod": "2026-11-02"
+    "hash": "06efa2179d552f19",
+    "lastmod": "2026-11-06"
   },
   "/templates/double-colored": {
-    "hash": "dd313ea9282d2a8a",
-    "lastmod": "2026-11-02"
+    "hash": "01f07318fe0e0ee3",
+    "lastmod": "2026-11-06"
   },
   "/templates/aside": {
-    "hash": "9051f81840a5e07c",
-    "lastmod": "2026-11-02"
+    "hash": "d7ee7223ace5b11c",
+    "lastmod": "2026-11-06"
   },
   "/templates/compact": {
-    "hash": "5e9caef2dddb1d91",
-    "lastmod": "2026-11-02"
+    "hash": "d7af3951e7170ec3",
+    "lastmod": "2026-11-06"
   },
   "/templates/elegant": {
-    "hash": "3e49850ebde06b70",
-    "lastmod": "2026-11-02"
+    "hash": "e79c863f4a2eee84",
+    "lastmod": "2026-11-06"
   },
   "/templates/contemporary": {
-    "hash": "fd412faef068b37b",
-    "lastmod": "2026-11-02"
+    "hash": "971fceb5059f4d63",
+    "lastmod": "2026-11-06"
   },
   "/templates/polished": {
-    "hash": "d44cf7ce4f903b5c",
-    "lastmod": "2026-11-02"
+    "hash": "7f7a9f80bc46a2d7",
+    "lastmod": "2026-11-06"
   },
   "/templates/technical": {
-    "hash": "0fd5bdade67e331d",
-    "lastmod": "2026-11-02"
+    "hash": "3339f02f0927f952",
+    "lastmod": "2026-11-06"
   },
   "/templates/creative": {
-    "hash": "8204d58f6a1043a4",
-    "lastmod": "2026-11-02"
+    "hash": "cbcbc9093aaf2213",
+    "lastmod": "2026-11-06"
   },
   "/templates/ivy": {
-    "hash": "50654fa6efe48aca",
-    "lastmod": "2026-11-02"
+    "hash": "dc3f733dabc4fa32",
+    "lastmod": "2026-11-06"
   },
   "/templates/onyx": {
-    "hash": "4279740a44aa2fac",
-    "lastmod": "2026-11-02"
+    "hash": "3950ecae5f461b7a",
+    "lastmod": "2026-11-06"
   },
   "/templates/cobalt": {
-    "hash": "98af5f8a3ce36a1e",
-    "lastmod": "2026-11-02"
+    "hash": "f75d1a16531f253f",
+    "lastmod": "2026-11-06"
   },
   "/templates/academic": {
-    "hash": "cdb21af4016ffbda",
-    "lastmod": "2026-11-02"
+    "hash": "fec976bfa5202b74",
+    "lastmod": "2026-11-06"
   },
   "/templates/verdant": {
-    "hash": "d6a18cdfeaa7a2cb",
-    "lastmod": "2026-11-02"
+    "hash": "efabe6e96c70a7f5",
+    "lastmod": "2026-11-06"
   },
   "/templates/sienna": {
-    "hash": "2ce4ab14b610d77f",
-    "lastmod": "2026-11-02"
+    "hash": "76c7eadf540221f2",
+    "lastmod": "2026-11-06"
   },
   "/templates/newton": {
-    "hash": "9db156177e48d7a3",
-    "lastmod": "2026-11-02"
+    "hash": "bd5615f370ad7ee1",
+    "lastmod": "2026-11-06"
   },
   "/templates/duet": {
-    "hash": "80e9fa93af9c7c77",
-    "lastmod": "2026-11-02"
+    "hash": "31bbb3dff6badacc",
+    "lastmod": "2026-11-06"
   },
   "/templates/slate": {
-    "hash": "1f292106ec36936d",
-    "lastmod": "2026-11-02"
+    "hash": "523a257b7619e486",
+    "lastmod": "2026-11-06"
   },
   "/templates/mercury": {
-    "hash": "899be1f1cc53d126",
-    "lastmod": "2026-11-02"
+    "hash": "8da440f4c0446de2",
+    "lastmod": "2026-11-06"
   },
   "/templates/halcyon": {
-    "hash": "2db9cdf15e5d8d06",
-    "lastmod": "2026-11-02"
+    "hash": "9960e4ba05f1ffea",
+    "lastmod": "2026-11-06"
   },
   "/templates/graphite": {
-    "hash": "fda55784c6989d2a",
-    "lastmod": "2026-11-02"
+    "hash": "e94e0f70c88c5e01",
+    "lastmod": "2026-11-06"
   },
   "/templates/portrait": {
-    "hash": "899a01ce00165f01",
-    "lastmod": "2026-11-02"
+    "hash": "84302f0275ee2ba8",
+    "lastmod": "2026-11-06"
   },
   "/templates/spotlight": {
-    "hash": "d213f3fa41a21373",
-    "lastmod": "2026-11-02"
+    "hash": "d63e9c9a95d3a736",
+    "lastmod": "2026-11-06"
   },
   "/templates/mono": {
-    "hash": "97206e9f50904ec0",
-    "lastmod": "2026-11-02"
+    "hash": "79d1d33121a241d4",
+    "lastmod": "2026-11-06"
   },
   "/templates/opal": {
-    "hash": "40fed26d5722bd3a",
-    "lastmod": "2026-11-02"
+    "hash": "26c21cb6c27ea623",
+    "lastmod": "2026-11-06"
   },
   "/templates/plainsong": {
-    "hash": "dfcfd310937dfdf0",
-    "lastmod": "2026-11-02"
+    "hash": "62c6149c1e5c7059",
+    "lastmod": "2026-11-06"
   },
   "/templates/quire": {
-    "hash": "77dd9bdcb1dfb612",
-    "lastmod": "2026-11-02"
+    "hash": "a1bd071114eb0db4",
+    "lastmod": "2026-11-06"
   },
   "/templates/scribe": {
-    "hash": "1e23085f9a76b5e1",
-    "lastmod": "2026-11-02"
+    "hash": "b035f1ea9f29d602",
+    "lastmod": "2026-11-06"
   },
   "/templates/beacon": {
-    "hash": "94ef9853ada76bef",
-    "lastmod": "2026-11-02"
+    "hash": "0fb9383d6b79172e",
+    "lastmod": "2026-11-06"
   },
   "/templates/bare": {
-    "hash": "303fe354f580505e",
-    "lastmod": "2026-11-02"
+    "hash": "5ea21fa0e147c95e",
+    "lastmod": "2026-11-06"
   },
   "/templates/signal": {
-    "hash": "88e487ef2eba33e5",
-    "lastmod": "2026-11-02"
+    "hash": "7fa84430d482c42d",
+    "lastmod": "2026-11-06"
   },
   "/templates/marker": {
-    "hash": "c57d9b2e76cd767d",
-    "lastmod": "2026-11-02"
+    "hash": "a056153fb80851df",
+    "lastmod": "2026-11-06"
   },
   "/templates/console": {
-    "hash": "281ba228884d7bb9",
-    "lastmod": "2026-11-02"
+    "hash": "4d553ca10a354696",
+    "lastmod": "2026-11-06"
   },
   "/templates/margin": {
-    "hash": "f1ec658b21cdfa48",
-    "lastmod": "2026-11-02"
+    "hash": "94384c77fb039d2f",
+    "lastmod": "2026-11-06"
   },
   "/templates/measure": {
-    "hash": "c5072b04bf803d52",
-    "lastmod": "2026-11-02"
+    "hash": "a23f3ca4c42854ab",
+    "lastmod": "2026-11-06"
   },
   "/examples": {
     "hash": "5e6649f07993dacc",

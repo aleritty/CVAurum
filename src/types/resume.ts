@@ -24,7 +24,7 @@ export const LocationSchema = z.object({
 /**
  * DA RIMUOVERE IN FUTURO: the fork's profiles stored their display words in
  * `text`. Carries them over to `label`, and an existing label wins. Remove once
- * every stored or exported résumé has been saved again (see AR-MODS.md).
+ * every stored or exported resume has been saved again (see AR-MODS.md).
  */
 function migrateProfileText(raw: unknown): unknown {
   if (!raw || typeof raw !== 'object' || !('text' in raw)) return raw

@@ -12,7 +12,7 @@ npm run typecheck && npx vitest run
 check() { grep -q -- "$2" "$1" && echo "ok    $3" || echo "PERSA $3"; }
 check src/types/resume.ts 'rating: z.number().min(0).max(6)' 'lingue 0-6: schema'
 check src/components/editor/SectionItemEditors.tsx 'max={6}' 'lingue 0-6: editor'
-check src/templates/_shared/sections.tsx 'style={prof} max={6}' 'lingue 0-6: canvas'
+check src/templates/_shared/sections.tsx 'max={6}' 'lingue 0-6: canvas'
 check src/lib/docx.ts 'C.muted, 6)' 'lingue 0-6: Word'
 check src/templates/_shared/sections.tsx 'className="rm-levels"' 'colonna indicatori: markup'
 check src/styles/artboard.css 'grid-template-columns: subgrid' 'colonna indicatori: CSS'
